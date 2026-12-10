@@ -98,6 +98,30 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Navan Agentic Access](https://apis.io/agentic-access/navan/navan-agentic-access/)
 
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [Booking](https://apis.io/schemas/navan/navan-booking/)
+- [CustomField](https://apis.io/schemas/navan/navan-custom-field/)
+- [CustomFieldOptionsInput](https://apis.io/schemas/navan/navan-custom-field-options-input/)
+- [DeleteResponse](https://apis.io/schemas/navan/navan-delete-response/)
+- [Job](https://apis.io/schemas/navan/navan-job/)
+- [ReceiptList](https://apis.io/schemas/navan/navan-receipt-list/)
+- [Transaction](https://apis.io/schemas/navan/navan-transaction/)
+- [TransactionBatchUpdate](https://apis.io/schemas/navan/navan-transaction-batch-update/)
+- [TransactionList](https://apis.io/schemas/navan/navan-transaction-list/)
+- [User](https://apis.io/schemas/navan/navan-user/)
+- [UserInput](https://apis.io/schemas/navan/navan-user-input/)
+- [Webhook](https://apis.io/schemas/navan/navan-webhook/)
+- [WebhookInput](https://apis.io/schemas/navan/navan-webhook-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Navan Context](https://apis.io/jsonld/navan/navan-context/)
+
 #### Collections (8)
 
 Postman and Open Collection request collections.
@@ -111,13 +135,32 @@ Postman and Open Collection request collections.
 - [Navan Bookings Users API](https://apis.io/collections/navan/open-navan-users-api/)
 - [Navan Bookings Webhooks API](https://apis.io/collections/navan/open-navan-webhooks-api/)
 
-#### Security (3)
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Navan Bookings Api Phrasing Overlay](https://apis.io/overlays/navan/navan-bookings-api-phrasing-overlay/)
+- [Navan Custom Fields Api Phrasing Overlay](https://apis.io/overlays/navan/navan-custom-fields-api-phrasing-overlay/)
+- [Navan Fees And Adjustments Api Phrasing Overlay](https://apis.io/overlays/navan/navan-fees-and-adjustments-api-phrasing-overlay/)
+- [Navan Receipts Api Phrasing Overlay](https://apis.io/overlays/navan/navan-receipts-api-phrasing-overlay/)
+- [Navan Transactions Api Phrasing Overlay](https://apis.io/overlays/navan/navan-transactions-api-phrasing-overlay/)
+- [Navan Users Api Phrasing Overlay](https://apis.io/overlays/navan/navan-users-api-phrasing-overlay/)
+- [Navan Webhooks Api Phrasing Overlay](https://apis.io/overlays/navan/navan-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Navan API Rules](https://apis.io/rules/navan/navan-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Navan Authentication](https://apis.io/security/navan/navan-authentication/)
 - [Navan Domain Security](https://apis.io/security/navan/navan-domain-security/)
 - [Navan Trust Center](https://apis.io/security/navan/navan-trust-center/)
+- [Navan Vulnerability Disclosure](https://apis.io/security/navan/navan-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
@@ -149,23 +192,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://navan.com)
 - [Documentation](https://developer.navan.com/)
+- [Getting started](https://navan.com/get-started)
+- [Pricing](https://navan.com/pricing)
+- [Changelog](https://navan.com/press/releases)
 - [Blog](https://navan.com/blog/rss.xml)
+- [Security](https://navan.com/security)
+- [Compliance](https://trust.navan.com/)
+- [Terms of service](https://navan.com/terms-of-use)
+- [Privacy policy](https://navan.com/privacy)
 - [GitHub](https://github.com/navan-public)
+- [Status](https://status.navan.com/)
 
 ## API Evangelist rating
 
-**Kin Score 31.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 32.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 53.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 57.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 34.9** — agent-ready
+**Agent readiness 39.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -175,7 +226,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -190,8 +241,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.1** — Payments
+**Regulatory alignment 18.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/navan/](https://apis.io/providers/navan/).
 
